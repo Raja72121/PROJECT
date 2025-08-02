@@ -1,0 +1,21 @@
+{
+    "robustness_file_name":"en_refine.json",
+    "factual_file_name":"en_fact.json",
+    "integration_file_name":"en_int.json",
+    "output_file_extension":"",
+    "result_path": "results/",
+    "models": [
+        "llama-3.1-8b-instant",
+        "qwen-qwq-32b",
+        "mistral-saba-24b",
+        "gemma2-9b-it",
+        "deepseek-r1-distill-llama-70b"
+    ],
+    "model_name":"llama-3.1-8b-instant",
+    "noise_rate": 0.4,
+    "passage_num": 5,
+    "num_queries": 50,
+    "retry_attempts": 3,
+    "timeout_limit": 60,
+    "UsePreCalculatedValue": true
+}

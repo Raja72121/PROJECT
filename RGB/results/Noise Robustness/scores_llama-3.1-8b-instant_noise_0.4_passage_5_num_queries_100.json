@@ -1,0 +1,9 @@
+{
+    "model": "llama-3.1-8b-instant",
+    "accuracy": 1.0,
+    "noise_rate": 0.4,
+    "correct_count": 100,
+    "total": 100,
+    "all_rate": 1.0,
+    "tt": 100
+}

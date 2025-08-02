@@ -1,0 +1,15 @@
+{
+    "conditions": [
+        {
+            "reject_rate": 0,
+            "all_rate": 0,
+            "correct_rate": 0,
+            "tt": 0,
+            "rejecttt": 0,
+            "correct_tt": 0,
+            "nums": 0,
+            "noise_rate": 0.2,
+            "condition_label": "factual_only"
+        }
+    ]
+}
